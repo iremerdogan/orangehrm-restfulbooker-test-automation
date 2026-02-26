@@ -1,0 +1,35 @@
+{
+    "auth":{
+        "username": "admin",
+        "password": "password123"
+    },
+
+    "reservation": {
+        "firstname": "Emily",
+        "lastname": "Watson",
+        "totalprice": 111,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2024-05-01",
+            "checkout": "2024-05-05"
+        },
+        "additionalneeds": "Wi-Fi"
+        },
+
+
+    "updated_booking": {
+        "firstname": "Jonathan",
+        "lastname": "Watson",
+        "totalprice": 111,
+        "depositpaid": true,
+        "bookingdates": 
+            {"checkin": "2024-05-01", "checkout": "2024-05-05"},
+        "additionalneeds": "Breakfast"
+        },
+        
+
+    "partial_update":{
+        "firstname": "Nina",
+        "totalprice": 222
+        }
+}
