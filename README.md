@@ -185,3 +185,16 @@ file:///C:/Users/<username>/playwright_pytest_project/reports/report.html
 - UI tests run in **headed mode** by default (browser opens visibly). This can be changed in `conftest.py` by setting `headless=True`.
 - API tests do not require a browser.
 - Both test suites are independent and can be run separately.
+
+
+
+## 🤝 Contributing
+
+This is a personal portfolio project. Suggestions and feedback are welcome!
+
+
+## 📧 Contact
+
+- GitHub: https://github.com/iremerdogan
+- LinkedIn: https://linkedin.com/in/irem-nur-erdoğan
+- Email: iremnurerdogan@protonmail.com
